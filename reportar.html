@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Reportar Incidente</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Help Desk</h1>
+    <nav>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="reportar.html">Reportar Incidente</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <h2>Reportar Incidente</h2>
+
+    <form>
+
+        <label>Nombre del Usuario</label>
+        <input type="text" placeholder="Ingrese su nombre">
+
+        <label>Correo Electrónico</label>
+        <input type="email" placeholder="correo@ejemplo.com">
+
+        <label>Categoría</label>
+        <select>
+            <option>Hardware</option>
+            <option>Software</option>
+            <option>Red</option>
+            <option>Impresoras</option>
+        </select>
+
+        <label>Prioridad</label>
+        <select>
+            <option>Baja</option>
+            <option>Media</option>
+            <option>Alta</option>
+        </select>
+
+        <label>Descripción del incidente</label>
+        <textarea rows="6" placeholder="Describa el problema"></textarea>
+
+        <button type="submit">Enviar Reporte</button>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>© 2026 Help Desk - Universidad Técnica de Manabí</p>
+</footer>
+
+</body>
+</html>
